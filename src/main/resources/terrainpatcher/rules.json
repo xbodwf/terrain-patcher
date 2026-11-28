@@ -1,0 +1,873 @@
+{
+  "meta": {
+    "name": "mechanomania-terrain",
+    "pack_format": 48,
+    "sourceWwoo": "2.3.4",
+    "generatedBy": "tools/gen_rules.py",
+    "description": "Mechanomania terrain only: Tectonic noise + WWOO-merged biomes (structures/end/ore-vein tweaks removed)"
+  },
+  "globalRemoveFeatures": [
+    "minecraft:monster_room",
+    "minecraft:monster_room_deep",
+    "minecraft:ore_dirt",
+    "minecraft:ore_gravel"
+  ],
+  "defaults": {
+    "applyToUnlistedWwooBiomes": true,
+    "applyToModpackBiomes": true,
+    "modpackDirs": [
+      "config/terrainpatcher/data"
+    ],
+    "skipBiomes": [
+      "minecraft:end_barrens",
+      "minecraft:end_highlands",
+      "minecraft:end_midlands",
+      "minecraft:small_end_islands"
+    ],
+    "removeFeatures": [
+      "minecraft:monster_room",
+      "minecraft:monster_room_deep",
+      "minecraft:ore_dirt",
+      "minecraft:ore_gravel"
+    ],
+    "carvers": {
+      "air": []
+    }
+  },
+  "biomes": {
+    "badlands": {
+      "removeFeatures": [
+        "minecraft:disk_sand",
+        "minecraft:disk_clay",
+        "minecraft:disk_gravel"
+      ],
+      "carvers": {
+        "air": []
+      }
+    },
+    "bamboo_jungle": {
+      "removeFeatures": [
+        "minecraft:disk_sand",
+        "minecraft:disk_clay"
+      ],
+      "carvers": {
+        "air": []
+      },
+      "setSpawnCategories": {
+        "ambient": [
+          {
+            "type": "minecraft:bat",
+            "maxCount": 2,
+            "minCount": 2,
+            "weight": 10
+          }
+        ]
+      }
+    },
+    "beach": {
+      "removeFeatures": [
+        "minecraft:disk_sand",
+        "minecraft:disk_clay"
+      ],
+      "carvers": {
+        "air": []
+      },
+      "setSpawnCategories": {
+        "ambient": [
+          {
+            "type": "minecraft:bat",
+            "maxCount": 2,
+            "minCount": 2,
+            "weight": 10
+          }
+        ]
+      }
+    },
+    "birch_forest": {
+      "removeFeatures": [
+        "minecraft:disk_sand",
+        "minecraft:disk_clay",
+        "minecraft:disk_gravel"
+      ],
+      "addFeatures": [
+        {
+          "step": 0,
+          "index": 0,
+          "id": "wythers:terrain/local/stone_cliffs"
+        }
+      ],
+      "carvers": {
+        "air": []
+      },
+      "setSpawnCategories": {
+        "ambient": [
+          {
+            "type": "minecraft:bat",
+            "maxCount": 2,
+            "minCount": 2,
+            "weight": 10
+          }
+        ]
+      }
+    },
+    "cherry_grove": {
+      "removeFeatures": [
+        "minecraft:disk_sand",
+        "minecraft:disk_clay"
+      ],
+      "carvers": {
+        "air": []
+      }
+    },
+    "cold_ocean": {
+      "carvers": {
+        "air": []
+      },
+      "setSpawnCategories": {
+        "ambient": [
+          {
+            "type": "minecraft:bat",
+            "maxCount": 2,
+            "minCount": 2,
+            "weight": 10
+          }
+        ]
+      }
+    },
+    "dark_forest": {
+      "carvers": {
+        "air": []
+      }
+    },
+    "deep_cold_ocean": {
+      "carvers": {
+        "air": []
+      }
+    },
+    "deep_dark": {
+      "removeFeatures": [
+        "minecraft:disk_sand",
+        "minecraft:disk_clay",
+        "minecraft:disk_gravel"
+      ],
+      "carvers": {
+        "air": [
+          "minecraft:cave_extra_underground",
+          "minecraft:canyon"
+        ]
+      }
+    },
+    "deep_frozen_ocean": {
+      "removeFeatures": [
+        "minecraft:disk_gravel"
+      ],
+      "carvers": {
+        "air": []
+      },
+      "setSpawnCategories": {
+        "ambient": [
+          {
+            "type": "minecraft:bat",
+            "maxCount": 2,
+            "minCount": 2,
+            "weight": 10
+          }
+        ]
+      }
+    },
+    "deep_lukewarm_ocean": {
+      "removeFeatures": [
+        "minecraft:disk_sand",
+        "minecraft:disk_clay",
+        "minecraft:disk_gravel"
+      ],
+      "carvers": {
+        "air": []
+      },
+      "setSpawnCategories": {
+        "ambient": [
+          {
+            "type": "minecraft:bat",
+            "maxCount": 2,
+            "minCount": 2,
+            "weight": 10
+          }
+        ]
+      }
+    },
+    "deep_ocean": {
+      "carvers": {
+        "air": []
+      }
+    },
+    "desert": {
+      "removeFeatures": [
+        "minecraft:disk_sand",
+        "minecraft:disk_clay",
+        "minecraft:disk_gravel"
+      ],
+      "addFeatures": [
+        {
+          "step": 9,
+          "after": "wythers:vegetation/local/patch/sugar_cane_desert",
+          "id": "minecraft:patch_cactus_desert"
+        }
+      ],
+      "carvers": {
+        "air": []
+      },
+      "setSpawnCategories": {
+        "ambient": [
+          {
+            "type": "minecraft:bat",
+            "maxCount": 2,
+            "minCount": 2,
+            "weight": 10
+          }
+        ],
+        "creature": [
+          {
+            "type": "minecraft:rabbit",
+            "maxCount": 3,
+            "minCount": 2,
+            "weight": 4
+          },
+          {
+            "type": "minecraft:camel",
+            "maxCount": 1,
+            "minCount": 1,
+            "weight": 1
+          },
+          {
+            "type": "minecraft:wolf",
+            "maxCount": 8,
+            "minCount": 4,
+            "weight": 2
+          }
+        ]
+      }
+    },
+    "dripstone_caves": {
+      "removeFeatures": [
+        "minecraft:disk_sand",
+        "minecraft:disk_clay",
+        "minecraft:disk_gravel"
+      ],
+      "carvers": {
+        "air": []
+      },
+      "setSpawnCategories": {
+        "ambient": [
+          {
+            "type": "minecraft:bat",
+            "maxCount": 2,
+            "minCount": 2,
+            "weight": 10
+          }
+        ]
+      }
+    },
+    "eroded_badlands": {
+      "removeFeatures": [
+        "minecraft:disk_sand",
+        "minecraft:disk_clay"
+      ],
+      "carvers": {
+        "air": []
+      },
+      "setSpawnCategories": {
+        "ambient": [
+          {
+            "type": "minecraft:bat",
+            "maxCount": 2,
+            "minCount": 2,
+            "weight": 10
+          }
+        ]
+      }
+    },
+    "flower_forest": {
+      "removeFeatures": [
+        "minecraft:disk_sand",
+        "minecraft:disk_clay",
+        "wythers:decor/dense_steam"
+      ],
+      "carvers": {
+        "air": []
+      },
+      "setSpawnCategories": {
+        "ambient": [
+          {
+            "type": "minecraft:bat",
+            "maxCount": 2,
+            "minCount": 2,
+            "weight": 10
+          }
+        ]
+      }
+    },
+    "forest": {
+      "removeFeatures": [
+        "minecraft:disk_sand",
+        "minecraft:disk_clay"
+      ],
+      "carvers": {
+        "air": []
+      }
+    },
+    "frozen_ocean": {
+      "removeFeatures": [
+        "minecraft:disk_gravel"
+      ],
+      "carvers": {
+        "air": []
+      },
+      "setSpawnCategories": {
+        "ambient": [
+          {
+            "type": "minecraft:bat",
+            "maxCount": 2,
+            "minCount": 2,
+            "weight": 10
+          }
+        ]
+      }
+    },
+    "frozen_peaks": {
+      "removeFeatures": [
+        "minecraft:disk_sand",
+        "minecraft:disk_clay"
+      ],
+      "carvers": {
+        "air": []
+      },
+      "setSpawnCategories": {
+        "ambient": [
+          {
+            "type": "minecraft:bat",
+            "maxCount": 2,
+            "minCount": 2,
+            "weight": 10
+          }
+        ]
+      }
+    },
+    "frozen_river": {
+      "removeFeatures": [
+        "minecraft:disk_clay"
+      ],
+      "carvers": {
+        "air": []
+      },
+      "setSpawnCategories": {
+        "ambient": [
+          {
+            "type": "minecraft:bat",
+            "maxCount": 2,
+            "minCount": 2,
+            "weight": 10
+          }
+        ]
+      }
+    },
+    "grove": {
+      "removeFeatures": [
+        "minecraft:disk_clay"
+      ],
+      "carvers": {
+        "air": []
+      }
+    },
+    "ice_spikes": {
+      "removeFeatures": [
+        "minecraft:disk_clay"
+      ],
+      "carvers": {
+        "air": []
+      },
+      "setSpawnCategories": {
+        "creature": [
+          {
+            "type": "minecraft:rabbit",
+            "weight": 10,
+            "minCount": 2,
+            "maxCount": 3
+          },
+          {
+            "type": "minecraft:wolf",
+            "weight": 2,
+            "minCount": 4,
+            "maxCount": 4
+          },
+          {
+            "type": "minecraft:fox",
+            "weight": 1,
+            "minCount": 2,
+            "maxCount": 4
+          },
+          {
+            "type": "minecraft:polar_bear",
+            "weight": 1,
+            "minCount": 1,
+            "maxCount": 2
+          },
+          {
+            "type": "minecraft:horse",
+            "maxCount": 6,
+            "minCount": 2,
+            "weight": 5
+          },
+          {
+            "type": "minecraft:donkey",
+            "maxCount": 3,
+            "minCount": 1,
+            "weight": 1
+          }
+        ]
+      }
+    },
+    "jagged_peaks": {
+      "removeFeatures": [
+        "minecraft:disk_sand",
+        "minecraft:disk_clay"
+      ],
+      "carvers": {
+        "air": []
+      },
+      "setSpawnCategories": {
+        "ambient": [
+          {
+            "type": "minecraft:bat",
+            "maxCount": 2,
+            "minCount": 2,
+            "weight": 10
+          }
+        ]
+      }
+    },
+    "jungle": {
+      "removeFeatures": [
+        "minecraft:disk_sand",
+        "minecraft:disk_clay"
+      ],
+      "carvers": {
+        "air": []
+      },
+      "setSpawnCategories": {
+        "ambient": [
+          {
+            "type": "minecraft:bat",
+            "maxCount": 2,
+            "minCount": 2,
+            "weight": 10
+          }
+        ]
+      }
+    },
+    "lukewarm_ocean": {
+      "carvers": {
+        "air": []
+      },
+      "setSpawnCategories": {
+        "ambient": [
+          {
+            "type": "minecraft:bat",
+            "maxCount": 2,
+            "minCount": 2,
+            "weight": 10
+          }
+        ]
+      }
+    },
+    "lush_caves": {
+      "removeFeatures": [
+        "minecraft:disk_sand",
+        "minecraft:disk_clay",
+        "minecraft:disk_gravel"
+      ],
+      "setSpawnCategories": {
+        "ambient": [
+          {
+            "type": "minecraft:bat",
+            "maxCount": 1,
+            "minCount": 1,
+            "weight": 10
+          }
+        ]
+      }
+    },
+    "mangrove_swamp": {
+      "carvers": {
+        "air": []
+      }
+    },
+    "meadow": {
+      "removeFeatures": [
+        "minecraft:disk_clay"
+      ],
+      "carvers": {
+        "air": []
+      }
+    },
+    "mushroom_fields": {
+      "removeFeatures": [
+        "minecraft:disk_sand",
+        "minecraft:disk_clay"
+      ],
+      "carvers": {
+        "air": []
+      },
+      "setSpawnCategories": {
+        "ambient": [
+          {
+            "type": "minecraft:bat",
+            "maxCount": 2,
+            "minCount": 2,
+            "weight": 10
+          }
+        ]
+      }
+    },
+    "ocean": {
+      "carvers": {
+        "air": []
+      }
+    },
+    "old_growth_birch_forest": {
+      "removeFeatures": [
+        "minecraft:disk_sand",
+        "minecraft:disk_clay",
+        "minecraft:disk_gravel"
+      ],
+      "addFeatures": [
+        {
+          "step": 0,
+          "index": 0,
+          "id": "wythers:terrain/local/stone_cliffs"
+        }
+      ],
+      "carvers": {
+        "air": []
+      },
+      "setSpawnCategories": {
+        "ambient": [
+          {
+            "type": "minecraft:bat",
+            "maxCount": 1,
+            "minCount": 1,
+            "weight": 10
+          }
+        ]
+      }
+    },
+    "old_growth_pine_taiga": {
+      "carvers": {
+        "air": []
+      }
+    },
+    "old_growth_spruce_taiga": {
+      "carvers": {
+        "air": []
+      },
+      "setSpawnCategories": {
+        "ambient": [
+          {
+            "type": "minecraft:bat",
+            "maxCount": 1,
+            "minCount": 1,
+            "weight": 10
+          }
+        ]
+      }
+    },
+    "plains": {
+      "removeFeatures": [
+        "minecraft:disk_sand",
+        "minecraft:disk_clay"
+      ],
+      "carvers": {
+        "air": []
+      },
+      "setSpawnCategories": {
+        "ambient": [
+          {
+            "type": "minecraft:bat",
+            "maxCount": 1,
+            "minCount": 1,
+            "weight": 10
+          }
+        ]
+      }
+    },
+    "river": {
+      "removeFeatures": [
+        "minecraft:disk_sand",
+        "minecraft:disk_clay"
+      ],
+      "carvers": {
+        "air": []
+      },
+      "setSpawnCategories": {
+        "ambient": [
+          {
+            "type": "minecraft:bat",
+            "maxCount": 1,
+            "minCount": 1,
+            "weight": 10
+          }
+        ]
+      }
+    },
+    "savanna": {
+      "removeFeatures": [
+        "minecraft:disk_clay"
+      ],
+      "carvers": {
+        "air": []
+      }
+    },
+    "savanna_plateau": {
+      "removeFeatures": [
+        "minecraft:disk_sand",
+        "minecraft:disk_clay"
+      ],
+      "carvers": {
+        "air": []
+      }
+    },
+    "snowy_beach": {
+      "removeFeatures": [
+        "minecraft:disk_sand",
+        "minecraft:disk_clay",
+        "minecraft:disk_gravel"
+      ],
+      "carvers": {
+        "air": []
+      },
+      "setSpawnCategories": {
+        "ambient": [
+          {
+            "type": "minecraft:bat",
+            "maxCount": 1,
+            "minCount": 1,
+            "weight": 10
+          }
+        ]
+      }
+    },
+    "snowy_plains": {
+      "removeFeatures": [
+        "minecraft:disk_clay"
+      ],
+      "carvers": {
+        "air": []
+      },
+      "setSpawnCategories": {
+        "ambient": [
+          {
+            "type": "minecraft:bat",
+            "maxCount": 1,
+            "minCount": 1,
+            "weight": 10
+          }
+        ]
+      }
+    },
+    "snowy_slopes": {
+      "removeFeatures": [
+        "minecraft:disk_sand",
+        "minecraft:disk_clay",
+        "wythers:decor/dense_steam"
+      ],
+      "carvers": {
+        "air": []
+      }
+    },
+    "snowy_taiga": {
+      "removeFeatures": [
+        "minecraft:disk_clay"
+      ],
+      "carvers": {
+        "air": []
+      }
+    },
+    "sparse_jungle": {
+      "removeFeatures": [
+        "minecraft:disk_sand",
+        "minecraft:disk_clay"
+      ],
+      "carvers": {
+        "air": []
+      },
+      "setSpawnCategories": {
+        "ambient": [
+          {
+            "type": "minecraft:bat",
+            "maxCount": 1,
+            "minCount": 1,
+            "weight": 10
+          }
+        ]
+      }
+    },
+    "stony_peaks": {
+      "removeFeatures": [
+        "minecraft:disk_sand",
+        "minecraft:disk_clay",
+        "wythers:decor/sparse_steam"
+      ],
+      "carvers": {
+        "air": []
+      },
+      "setSpawnCategories": {
+        "ambient": [
+          {
+            "type": "minecraft:bat",
+            "maxCount": 1,
+            "minCount": 1,
+            "weight": 10
+          }
+        ]
+      }
+    },
+    "stony_shore": {
+      "removeFeatures": [
+        "minecraft:disk_sand",
+        "minecraft:disk_clay",
+        "minecraft:disk_gravel"
+      ],
+      "carvers": {
+        "air": []
+      },
+      "setSpawnCategories": {
+        "ambient": [
+          {
+            "type": "minecraft:bat",
+            "maxCount": 1,
+            "minCount": 1,
+            "weight": 10
+          }
+        ]
+      }
+    },
+    "sunflower_plains": {
+      "removeFeatures": [
+        "minecraft:disk_sand",
+        "minecraft:disk_clay",
+        "minecraft:disk_gravel"
+      ],
+      "carvers": {
+        "air": []
+      },
+      "setSpawnCategories": {
+        "ambient": [
+          {
+            "type": "minecraft:bat",
+            "maxCount": 1,
+            "minCount": 1,
+            "weight": 10
+          }
+        ]
+      }
+    },
+    "swamp": {
+      "removeFeatures": [
+        "minecraft:disk_clay"
+      ],
+      "carvers": {
+        "air": []
+      }
+    },
+    "taiga": {
+      "removeFeatures": [
+        "minecraft:disk_clay",
+        "wythers:decor/sparse_steam"
+      ],
+      "carvers": {
+        "air": []
+      }
+    },
+    "warm_ocean": {
+      "removeFeatures": [
+        "minecraft:disk_sand",
+        "minecraft:disk_clay",
+        "minecraft:disk_gravel"
+      ],
+      "carvers": {
+        "air": []
+      },
+      "setSpawnCategories": {
+        "ambient": [
+          {
+            "type": "minecraft:bat",
+            "maxCount": 1,
+            "minCount": 1,
+            "weight": 10
+          }
+        ]
+      }
+    },
+    "windswept_forest": {
+      "removeFeatures": [
+        "minecraft:disk_sand",
+        "minecraft:disk_clay"
+      ],
+      "carvers": {
+        "air": []
+      }
+    },
+    "windswept_gravelly_hills": {
+      "removeFeatures": [
+        "minecraft:disk_sand",
+        "minecraft:disk_clay"
+      ],
+      "carvers": {
+        "air": []
+      }
+    },
+    "windswept_hills": {
+      "removeFeatures": [
+        "minecraft:disk_sand",
+        "minecraft:disk_clay"
+      ],
+      "carvers": {
+        "air": []
+      }
+    },
+    "windswept_savanna": {
+      "carvers": {
+        "air": []
+      },
+      "setSpawnCategories": {
+        "ambient": [
+          {
+            "type": "minecraft:bat",
+            "maxCount": 1,
+            "minCount": 1,
+            "weight": 10
+          }
+        ]
+      }
+    },
+    "wooded_badlands": {
+      "removeFeatures": [
+        "minecraft:disk_sand",
+        "minecraft:disk_clay",
+        "minecraft:disk_gravel"
+      ],
+      "carvers": {
+        "air": []
+      },
+      "setSpawnCategories": {
+        "ambient": [
+          {
+            "type": "minecraft:bat",
+            "maxCount": 1,
+            "minCount": 1,
+            "weight": 10
+          }
+        ]
+      }
+    }
+  }
+}

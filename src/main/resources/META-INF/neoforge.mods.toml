@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+issueTrackerURL="https://example.invalid/terrain-patcher"
+
+[[mods]]
+modId="terrainpatcher"
+version="1.0.0"
+displayName="WWOO Terrain Patcher (runtime)"
+authors="private test build"
+description='''Patches the installed WWOO biome JSONs in memory at runtime and adds the Tectonic terrain data. No game files and no WWOO files are modified on disk.'''
+displayTest="IGNORE_ALL_VERSION"
+
+[[dependencies.terrainpatcher]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.terrainpatcher]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.terrainpatcher]]
+modId="wwoo"
+type="required"
+versionRange="[2.3.0,)"
+ordering="AFTER"
+side="BOTH"

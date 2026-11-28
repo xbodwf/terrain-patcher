@@ -1,0 +1,22 @@
+# Build output
+/build/
+/out/
+
+# WWOO jars are CC BY-NC-ND 4.0 and are not redistributed.
+# Put a local copy at input/wwoo-2.3.4.jar to run the offline self-test.
+/input/*
+
+# Throwaway test servers (worlds, jars, logs). Only the results are kept.
+/test-server/*
+!/test-server/RESULTS.md
+/test-server2/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Editors / OS
+.DS_Store
+*.swp
+.idea/
+.vscode/
